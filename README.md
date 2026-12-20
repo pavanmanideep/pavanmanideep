@@ -8,7 +8,7 @@
 ---
 
 ### 🔭 What I Do
-CRM Architect at **NeoSoft, Dubai** — architecting enterprise CRM and agentic AI solutions across the GCC, built on **Microsoft Dynamics 365 CE, Power Platform, and Azure AI**.
+I Architect, Engineer enterprise CRM and agentic AI solutions across the GCC, built on **Microsoft Dynamics 365 CE, Power Platform, and Azure AI**.
 
 ### 🤔 What Drives Me
 I love helping organizations move through digital transformation, and helping professionals with:
